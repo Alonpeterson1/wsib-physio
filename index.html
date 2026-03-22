@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Body Dynamics Physiotherapy Clinic in Toronto offering sports physiotherapy, pelvic floor therapy, and comprehensive rehabilitation services">
+    <title>Body Dynamics Physiotherapy | Toronto Physiotherapy Clinic</title>
+    <style>
+        :root {
+            --primary: #019640;  /* Green */
+            --secondary: #000000; /* Dark blue */
+            --accent: #000000;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #14103f;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--secondary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(20,16,63,0.8), rgba(20,16,63,0.8)), url('https://cdn-ildnepc.nitrocdn.com/dFPWdUjyEAxcCwLjmySwGuCexXjWIQds/assets/images/optimized/rev-df52b90/bodydynamics.ca/wp-content/uploads/2024/09/how-chiropractic-treatment-work.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #017a34;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(1,150,64,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--secondary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Body <span>Dynamics</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Physiotherapy Clinic in Toronto</h2>
+            <p>Specializing in sports physiotherapy and pelvic floor therapy for comprehensive rehabilitation and performance enhancement</p>
+            <a href="tel:6477992686" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>WSIB Physio: Expert Rehabilitation for Workplace Injuries in Ontario</h1>
+
+<p>If you are searching for professional <a href="https://bodydynamics.ca/wsib/">wsib physio</a> services, Body Dynamics provides comprehensive physiotherapy care for individuals recovering from workplace injuries. Their expert team specializes in helping patients navigate the WSIB (Workplace Safety and Insurance Board) system while delivering personalized rehabilitation programs that restore function, alleviate pain, and support a safe return to work. With a focus on evidence-based treatment and patient-centered care, Body Dynamics ensures each client receives the guidance and support necessary for optimal recovery.</p>
+        <img src="https://cdn-ildnepc.nitrocdn.com/dFPWdUjyEAxcCwLjmySwGuCexXjWIQds/assets/images/optimized/rev-df52b90/bodydynamics.ca/wp-content/uploads/2025/12/shoulder-impingement.webp" alt="Physiotherapy treatment" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+<p>Workplace injuries can range from minor strains to more severe musculoskeletal or joint injuries. Effective rehabilitation is essential not only for physical recovery but also to prevent long-term complications that can affect mobility, productivity, and overall quality of life. WSIB physiotherapy addresses the unique needs of injured workers, offering targeted therapies designed to promote healing and restore independence.</p>
+
+<p>Body Dynamics combines clinical expertise with a thorough understanding of WSIB requirements. Their physiotherapists assess the injury, develop a customized treatment plan, and provide ongoing support to help patients regain strength, mobility, and confidence. This holistic approach ensures that patients are treated safely and efficiently while navigating the WSIB claims process.</p>
+
+<h2>Understanding WSIB Physiotherapy</h2>
+
+<p>WSIB physiotherapy is specifically tailored to workers who have sustained injuries on the job and are seeking rehabilitation under the Workplace Safety and Insurance Board system in Ontario. Physiotherapists working with WSIB cases focus on:</p>
+
+<ul>
+<li>Reducing pain and inflammation from workplace-related injuries.</li>
+<li>Restoring range of motion and physical function.</li>
+<li>Preventing re-injury and promoting long-term musculoskeletal health.</li>
+<li>Supporting safe return to work and functional independence.</li>
+<li>Educating patients on proper ergonomics, posture, and body mechanics.</li>
+</ul>
+
+<p>Body Dynamics works closely with patients and employers to ensure treatment aligns with WSIB regulations while delivering personalized care to facilitate a successful recovery and reintegration into the workplace.</p>
+
+<h2>Common Injuries Treated with WSIB Physio</h2>
+
+<p>Workplace injuries can affect various parts of the body and range in severity. Some of the most common injuries treated through WSIB physiotherapy include:</p>
+
+<ul>
+<li><strong>Muscle Strains and Sprains:</strong> Injuries to muscles, ligaments, or tendons due to lifting, repetitive tasks, or sudden movements.</li>
+<li><strong>Back and Neck Injuries:</strong> Conditions like herniated discs, whiplash, or chronic pain caused by improper ergonomics or accidents.</li>
+<li><strong>Shoulder and Upper Limb Injuries:</strong> Rotator cuff tears, tendonitis, and repetitive strain injuries common in manual labor jobs.</li>
+<li><strong>Knee and Lower Limb Injuries:</strong> ACL tears, meniscus injuries, and overuse conditions that affect mobility and function.</li>
+<li><strong>Post-Surgical Rehabilitation:</strong> Recovery programs following surgical intervention for workplace injuries.</li>
+</ul>
+
+<p>Body Dynamics provides targeted therapy for each type of injury, combining manual therapy, therapeutic exercises, and patient education to restore function and improve outcomes efficiently.</p>
+
+<h2>Benefits of WSIB Physiotherapy</h2>
+
+<p>WSIB physiotherapy offers several advantages for injured workers. Beyond pain relief, physiotherapy helps restore mobility, strength, and flexibility, reducing the risk of long-term disability. Structured rehabilitation programs also educate patients about proper body mechanics and preventive strategies, promoting long-term musculoskeletal health.</p>
+
+<p>Additionally, working with a WSIB-approved physiotherapist ensures that treatment is covered under the WSIB insurance plan, reducing out-of-pocket costs for patients. Body Dynamics provides transparent guidance and documentation to streamline the claims process, allowing patients to focus on recovery rather than administrative concerns.</p>
+
+<p>WSIB physiotherapy also helps patients regain confidence in their physical abilities, making it easier to return to work safely and effectively. Customized therapy programs address specific job demands and functional goals, ensuring that rehabilitation is practical and relevant to everyday workplace activities.</p>
+
+<h2>The Physiotherapy Process</h2>
+
+<p>When beginning WSIB physiotherapy at Body Dynamics, patients undergo a comprehensive assessment to identify the extent of the injury, functional limitations, and recovery goals. This evaluation may include:</p>
+
+<ul>
+<li>Medical and workplace history review.</li>
+<li>Range of motion and strength assessments.</li>
+<li>Postural and ergonomic evaluation.</li>
+<li>Identification of pain triggers and functional limitations.</li>
+<li>Development of a personalized treatment plan aligned with WSIB protocols.</li>
+</ul>
+
+<p>Following assessment, treatment may include a combination of manual therapy, therapeutic exercises, modalities such as ultrasound or electrical stimulation, and patient education. Progress is closely monitored, and therapy is adjusted as needed to ensure optimal outcomes.</p>
+
+<h2>Return-to-Work and Functional Rehabilitation</h2>
+
+<p>A key component of WSIB physiotherapy is supporting patients’ safe and efficient return to work. Body Dynamics develops rehabilitation programs that are tailored to the specific physical demands of the patient’s job, ensuring that functional strength, endurance, and flexibility are restored. Gradual reintegration into work activities reduces the risk of re-injury and promotes long-term workplace performance.</p>
+
+<p>Education on ergonomic practices, lifting techniques, and movement strategies is integrated into the rehabilitation program, empowering patients to work safely and prevent future injuries. Body Dynamics’ focus on functional recovery ensures that patients not only heal but thrive in their professional environment.</p>
+
+<h2>Post-Treatment Care and Maintenance</h2>
+
+<p>Even after formal physiotherapy sessions conclude, ongoing care is essential to maintain improvements and prevent recurrence. Body Dynamics provides patients with home exercise programs, posture guidance, and strategies for injury prevention. Regular follow-up appointments may be scheduled to monitor progress and address any emerging issues.</p>
+
+<p>By promoting a long-term commitment to musculoskeletal health, WSIB physiotherapy ensures sustained recovery and helps patients maintain an active and productive lifestyle.</p>
+
+<h2>Choosing the Right WSIB Physiotherapy Clinic</h2>
+
+<p>Selecting a professional and experienced WSIB physiotherapy provider is crucial for effective recovery. Factors to consider include therapist expertise, clinic reputation, range of services, and patient-centered care approach. A qualified clinic like Body Dynamics offers comprehensive assessments, customized treatment plans, and a deep understanding of WSIB requirements, ensuring patients receive safe, effective, and efficient care.</p>
+
+<p>Body Dynamics combines advanced physiotherapy techniques with supportive patient guidance, providing a holistic approach to rehabilitation that emphasizes long-term wellness, injury prevention, and functional restoration.</p>
+
+<h2>Conclusion</h2>
+
+<p>WSIB physiotherapy plays a critical role in helping injured workers recover safely, regain function, and return to work with confidence. Clinics like Body Dynamics provide expert care, personalized rehabilitation programs, and education to support sustainable recovery and long-term musculoskeletal health.</p>
+
+<p>By addressing the physical, functional, and preventive aspects of workplace injuries, WSIB physiotherapy ensures patients can achieve optimal recovery, reduce pain, and maintain independence in daily and professional activities. Expert guidance and evidence-based treatment make it possible for injured workers to return to their jobs safely and efficiently while promoting long-term wellness.</p>
+             </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Physiotherapy Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-running"></i>
+                <h3>Sports Physiotherapy</h3>
+                <p>Specialized treatment for athletes and active individuals to recover from injuries and enhance performance.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-procedures"></i>
+                <h3>Pelvic Floor Therapy</h3>
+                <p>Expert care for pelvic health issues including incontinence, pain, and postpartum recovery.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bone"></i>
+                <h3>Orthopedic Rehabilitation</h3>
+                <p>Comprehensive treatment for musculoskeletal injuries and post-surgical recovery.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-wheelchair"></i>
+                <h3>Neurological Physiotherapy</h3>
+                <p>Specialized care for stroke, MS, Parkinson's and other neurological conditions.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-user-md"></i>
+                <h3>Manual Therapy</h3>
+                <p>Hands-on techniques to relieve pain and restore mobility.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-notes-medical"></i>
+                <h3>Custom Treatment Plans</h3>
+                <p>Personalized rehabilitation programs tailored to your specific needs and goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Our Clinic</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We're here to help you on your recovery journey. Contact us to schedule an appointment or ask about our services.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> 647-799-2686</p>
+                <p><strong>Email:</strong> eglinton@bodydynamics.ca</p>
+                <p><strong>Address:</strong> 2010 Eglinton Ave West Suite 202, North York, Ontario M6E 2K3</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:6477992686" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d23078.042930327043!2d-79.455451!3d43.694849!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b33ee3bd27cb3%3A0xd6133bc1ee562bf7!2sBody%20Dynamics%20Physiotherapy%20Clinic%20on%20Eglinton!5e0!3m2!1sen!2sus!4v1735371274377!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Body Dynamics Physiotherapy Clinic provides expert care with a personalized approach to rehabilitation and wellness.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Clinic Hours</h3>
+                    <p>Monday-Friday: 8am - 8pm</p>
+                    <p>Saturday: 9am - 4pm</p>
+                    <p>Sunday: Closed</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#home" style="color: var(--text-light);">Home</a></p>
+                    <p><a href="#services" style="color: var(--text-light);">Services</a></p>
+                    <p><a href="#contact" style="color: var(--text-light);">Contact</a></p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Body Dynamics Physiotherapy Clinic. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
